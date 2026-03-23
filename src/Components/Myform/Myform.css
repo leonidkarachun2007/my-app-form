@@ -1,0 +1,11 @@
+.nonvalid 
+{
+    background-color: aqua;
+    color: black;
+    border: 1px solid black;
+}
+
+.valid 
+{
+    background-color: rgb(255, 74, 74);
+}
