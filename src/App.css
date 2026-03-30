@@ -1,19 +1,29 @@
+
 form
 {
     padding-left: 20px;
+    padding-top: 63px;
+    background-color: rgb(73, 81, 101);
+    width: 400px;
+    height: 450px;
+    margin-left: 44px;
+    margin-top: 83px;
+    
 }
 
 .valid
 {
-    /* display: none; */
+    display: none;
     /* border-color: rgb(6, 42, 222); */
     background-color: rgb(162, 248, 219);
+    margin-top: 333px;
 
 }
 .invalid
 {
-    /* display: inline; */
+    display: block;
     color:red;
+    
     /* background-color:rgb(235, 172, 172); */
 }
 
@@ -31,4 +41,33 @@ form
 .none
 {
     display: none;
+}
+
+
+img {
+    width: 11%;
+    margin-top: -140px;
+    margin-left: 100px;
+    position: absolute;
+}
+
+
+.but {
+    background-color: rgb(102, 168, 255);
+    width: 200px;
+    height: 50px;
+    border: 2px solid rgb(18, 219, 255);
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 73px;
+}
+
+.design_input {
+    width: 333px;
+    height: 30px;
+
+}
+
+.design_label {
+    color: aliceblue;
 }
